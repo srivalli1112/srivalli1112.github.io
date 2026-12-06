@@ -382,7 +382,7 @@ export const modes = [
 export type ModeId = (typeof modes)[number]['id']
 
 // ─── Home page sections (one long scroll). Placeholder text marked pending: true. ───
-export type Entry = { title: string; sub?: string; detail?: string; items?: string[]; pending?: boolean; media?: Media; links?: { label: string; href: string }[] }
+export type Entry = { title: string; sub?: string; detail?: string; items?: string[]; pending?: boolean; media?: Media; video?: { src: string; poster: string; label: string }; links?: { label: string; href: string }[] }
 export const PLACEHOLDER = 'Details coming soon.'
 export const sections: Record<'experience' | 'hackathons' | 'leadership' | 'honors' | 'projects' | 'learning', { title: string; entries: Entry[] }> = {
   experience: { title: 'Experience', entries: [
@@ -417,7 +417,10 @@ export const sections: Record<'experience' | 'hackathons' | 'leadership' | 'hono
   ] },
   projects: { title: 'Projects', entries: [
     { title: '2K7 Final Project', detail: PLACEHOLDER, pending: true },
-    { title: 'Personal Project', detail: PLACEHOLDER, pending: true },
+    { title: 'OhmNet: a neural network built from resistors', sub: 'Personal project · ECE Spark Challenge 2026',
+      detail: 'A one-layer neural network where the weighted voting happens in analog: lit pixels drive 100 kΩ resistors, Kirchhoff sums the currents at an op-amp node, and an MCP3008 ADC reads the answer for an FPGA. The FPGA also runs a digital twin that counts pixels for the exact score, and both agree on X, O and +. The explainer covers why compute-in-memory matters, IBM’s analog AI chips, OhmNet’s limits, and v2 with digital potentiometers so the board can train itself.',
+      items: ['Analog compute-in-memory', 'Op-amps', 'MCP3008 ADC', 'FPGA', 'Digital twin'],
+      video: { src: 'media/ohmnet.mp4', poster: 'media/ohmnet-poster.webp', label: 'OhmNet explainer video, 12 minutes' } },
   ] },
   learning: { title: 'Courses & learning', entries: [
     { title: "Computer Systems: A Programmer's Perspective (CS:APP)", detail: PLACEHOLDER, pending: true },
@@ -717,7 +720,7 @@ export const sectionBlocks: { id: string; title: string; items: string[]; highli
   { id: 'hackathons', title: 'Hackathons', items: ['RouteEdge, CHIPS and AI finalist', 'StarkHacks WiFi-mapping wearable'] },
   { id: 'leadership', title: 'Leadership', items: ['Vice President, HPC Club', 'ENGR 131 teaching assistant', 'Shreve ESC peer tutor', 'WiE mentor', 'Purdue Student Government'] },
   { id: 'honors', title: 'Honors & more', items: ['Dean’s List, Fall 2025', 'UK Registered Design No. 6332718', 'Semiconductor 101 series, RCR, Claude Academy'] },
-  { id: 'projects', title: 'Projects', items: ['2K7 final project', 'A personal project'] },
+  { id: 'projects', title: 'Projects', items: ['2K7 final project', 'OhmNet: a neural network built from resistors'] },
   { id: 'learning', title: 'Courses & learning', items: ['My ECE 20007 lab prep guide', 'My PMPP notes', 'CS:APP, Dive into Deep Learning', 'DS 221 and DS 295'] },
   { id: 'before', title: 'Connecting the dots', early: true, items: ['High school', 'Project intern at Vishnu Foundation TBI · President, The Money Talkies · Debate Officer, Online Model UN'], link: { id: 'early-hackathons', label: 'High school hackathons' } },
 ]

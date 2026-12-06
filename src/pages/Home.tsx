@@ -247,6 +247,7 @@ function EntrySection({ id, side }: { id: keyof typeof sections; side: 'left' | 
                 {e.detail && <p className={`mt-3 max-w-measure ${e.pending ? 'pending' : 'text-muted'}`}>{e.detail}</p>}
                 {e.links && <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1">{e.links.map((l) => <a key={l.href} className="tlink font-semibold" href={l.href} target="_blank" rel="noopener">{l.label} ↗</a>)}</p>}
                 {e.media && <div className="mt-4 max-w-[16rem]"><Thumb m={e.media} fit="contain" /></div>}
+                {e.video && <video className="mt-5 w-full rounded border border-line bg-black" controls preload="none" playsInline poster={e.video.poster} aria-label={e.video.label}><source src={e.video.src} type="video/mp4" /></video>}
               </div>
             </li>
           ))}
