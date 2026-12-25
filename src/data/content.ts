@@ -427,6 +427,8 @@ export const sections: Record<'experience' | 'hackathons' | 'leadership' | 'hono
     { title: 'Dive into Deep Learning', detail: PLACEHOLDER, pending: true },
     { title: 'DS 221', detail: PLACEHOLDER, pending: true },
     { title: 'DS 295', detail: PLACEHOLDER, pending: true },
+    { title: 'Nand to Tetris learning', detail: PLACEHOLDER, pending: true },
+    { title: 'UVM guide', detail: PLACEHOLDER, pending: true },
   ] },
 }
 
@@ -721,7 +723,7 @@ export const sectionBlocks: { id: string; title: string; items: string[]; highli
   { id: 'leadership', title: 'Leadership', items: ['Vice President, HPC Club', 'ENGR 131 teaching assistant', 'Shreve ESC peer tutor', 'WiE mentor', 'Purdue Student Government'] },
   { id: 'honors', title: 'Honors & more', items: ['Dean’s List, Fall 2025', 'UK Registered Design No. 6332718', 'Semiconductor 101 series, RCR, Claude Academy'] },
   { id: 'projects', title: 'Projects', items: ['2K7 final project', 'OhmNet: a neural network built from resistors'] },
-  { id: 'learning', title: 'Courses & learning', items: ['My ECE 20007 lab prep guide', 'My PMPP notes', 'CS:APP, Dive into Deep Learning', 'DS 221 and DS 295'] },
+  { id: 'learning', title: 'Courses & learning', items: ['My ECE 20007 lab prep guide', 'My PMPP notes', 'CS:APP, Dive into Deep Learning', 'DS 221 and DS 295', 'Nand to Tetris, UVM guide'] },
   { id: 'before', title: 'Connecting the dots', early: true, items: ['High school', 'Project intern at Vishnu Foundation TBI · President, The Money Talkies · Debate Officer, Online Model UN'], link: { id: 'early-hackathons', label: 'High school hackathons' } },
 ]
 
